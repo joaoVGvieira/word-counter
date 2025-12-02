@@ -18,7 +18,7 @@ O projeto pode ser executado localmente ou via Docker. Abaixo estão as duas for
 
 ### Opção 1: Docker Compose (recomendado)
 
-Requer apenas o Docker instalado.
+Requer apenas o Docker instalado e aberto.
 
 1. Abra o terminal na raiz do projeto.
 2. Execute:
