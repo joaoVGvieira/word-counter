@@ -1,0 +1,6 @@
+services:
+  contador-app:
+    build: .
+    image: contador-palavras
+    stdin_open: true 
+    tty: true        
